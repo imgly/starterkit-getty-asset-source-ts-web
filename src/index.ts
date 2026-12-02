@@ -52,8 +52,7 @@ const config = {
 // Option 1: Read from environment variables (recommended for new projects with .env)
 const gettyConfig = {
   gettyProxyUrl: import.meta.env.VITE_GETTY_IMAGES_PROXY_URL as
-    | string
-    | undefined
+    string | undefined
 };
 
 // Option 2: Direct configuration (for existing projects or custom setups)
